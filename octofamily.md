@@ -1,7 +1,7 @@
 # hello 
 ## hello
 
-`gjgjgj
+*gjgjgj*
 
  * git init -.git 폴더생성 모든 명령을 칠 수 있음.
  * git status - commit이 아직 안된 파일, 해야할 파일을 보여줌
