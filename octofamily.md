@@ -1,6 +1,7 @@
 # hello 
 ## hello
 
+`gdgd`
 *gjgjgj*
 
  * git init -.git 폴더생성 모든 명령을 칠 수 있음.
