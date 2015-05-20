@@ -15,4 +15,5 @@
  * git push -u origin master - master폴더(commit했던 폴더를 복사해서 저장해놓은 폴더)를 origin에 넣겠당
  * git pull origin master - origin에 있는 master라는 폴더를 가져올껭
  * git diff HEAD - 가장 최근에 저장했던 두개의 폴더를 비교
+----------
 
