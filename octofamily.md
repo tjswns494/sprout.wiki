@@ -1,3 +1,6 @@
+ 
+# hello #
+
  * git init -.git 폴더생성 모든 명령을 칠 수 있음.
  * git status - commit이 아직 안된 파일, 해야할 파일을 보여줌
  * git add - .git file 의 내역을 저장(시간, 작성자)
@@ -8,5 +11,3 @@
  * git pull origin master - origin에 있는 master라는 폴더를 가져올껭
  * git diff HEAD - 가장 최근에 저장했던 두개의 폴더를 비교
 
-------
-------
